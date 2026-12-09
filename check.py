@@ -26,6 +26,7 @@ PASS, TODO, FAIL = "PASS", "TODO", "FAIL"
 results = []
 
 
+
 def report(status, text, hint=None):
     results.append(status)
     print(f"  [{status}] {text}")

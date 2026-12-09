@@ -7,3 +7,14 @@
    The library version: projects/library_example/queries/add.sql
    Write your SQL below this comment. */
 
+-- adds a new album to the Music Vault collection
+INSERT INTO albums (
+    artist_id,
+    album_title,
+    release_year
+)
+VALUES (
+    :artist_id,
+    :album_title,
+    :release_year
+);

@@ -9,3 +9,11 @@
    The library version: projects/library_example/queries/add_author_options.sql
    Write your SQL below this comment. */
 
+
+-- provides artist choices for the Add Album dropdown
+SELECT
+    artist_id,
+    artist_name
+FROM artists
+ORDER BY artist_name;
+

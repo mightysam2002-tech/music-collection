@@ -7,3 +7,12 @@
    The library version: projects/library_example/queries/list.sql
    Write your SQL below this comment. */
 
+
+-- lists all albums with their artist names and release years.
+SELECT
+    album_id AS id,
+    album_title AS "Album",
+    artist_name AS "Artist",
+    release_year AS "Release Year"
+FROM album_catalog
+ORDER BY album_title;

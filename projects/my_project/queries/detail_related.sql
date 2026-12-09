@@ -6,3 +6,12 @@
    The library version: projects/library_example/queries/detail_related.sql
    Write your SQL below this comment. */
 
+
+-- lists all songs belonging to the selected album
+SELECT
+    song_title AS "Song Title",
+    track_number AS "Track Number",
+    duration_seconds AS "Duration (Seconds)"
+FROM songs
+WHERE album_id = :id
+ORDER BY track_number;

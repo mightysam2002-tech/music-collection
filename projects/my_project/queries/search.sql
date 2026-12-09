@@ -10,3 +10,15 @@
    The library version: projects/library_example/queries/search.sql
    Write your SQL below this comment. */
 
+-- searches for albums by album title or artist name
+SELECT
+    albums.album_id AS id,
+    albums.album_title AS "Album",
+    artists.artist_name AS "Artist",
+    albums.release_year AS "Release Year"
+FROM albums
+INNER JOIN artists
+    ON albums.artist_id = artists.artist_id
+WHERE albums.album_title LIKE '%' || :term || '%'
+    OR artists.artist_name LIKE '%' || :term || '%'
+ORDER BY albums.album_title;

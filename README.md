@@ -1,11 +1,12 @@
-# My Capstone Project
+# Music Vault
 
 > **Students:** fill in this top section in Part 4, Step 13 of the guide. Replace everything in this box.
 
 **Live site:** https://your-app-name.onrender.com
-**Built by:** Your Name, CIS 4720
+**Built by:** Sam Barnes, CIS 4720
 
-One or two sentences about what your site keeps track of and who would use it.
+Music Vault is a personal music database for organizing and exploring artists, albums, and songs. It allows users to browse album collections, view track listings, search for albums, and add new albums to the catalog.
+
 
 **Database design**
 
@@ -13,9 +14,9 @@ One or two sentences about what your site keeps track of and who would use it.
 
 | Table | What one row is |
 |---|---|
-| table_one | ... |
-| table_two | ... |
-| table_three | ... |
+| artists | One music artist, including their name and country |
+| albums | One album, including its title, release year, and associated artist |
+| songs | One song, including its title, track number, duration, and associated album |
 
 ---
 
